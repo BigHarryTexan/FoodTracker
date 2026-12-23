@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Food Tracker burger icon">
+  <rect width="512" height="512" fill="#1565A0" />
+  <g transform="translate(120, 128)">
+    <!-- Top bun -->
+    <path d="M12 104C12 44 68 0 136 0C204 0 260 44 260 104Z" fill="#FFFFFF" />
+    <!-- Wavy lettuce -->
+    <path d="M12 132C32 118 52 118 72 132C92 146 112 146 132 132C152 118 172 118 192 132C212 146 232 146 260 130" fill="none" stroke="#E5F3EF" stroke-width="18" stroke-linecap="round" />
+    <!-- Sea green patty -->
+    <rect x="4" y="160" width="264" height="36" rx="18" fill="#21867A" />
+    <!-- Bottom bun -->
+    <path d="M12 214H260C260 242 238 258 212 258H60C34 258 12 242 12 214Z" fill="#FFFFFF" />
+  </g>
+</svg>
